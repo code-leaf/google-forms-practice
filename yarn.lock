@@ -856,9 +856,9 @@ chalk@^5.4.1:
   integrity sha512-7NzBL0rN6fMUW+f7A6Io4h40qQlG+xGmtMxfbnH/K7TAtt8JQWVQK+6g0UXKMeVJoyV5EkkNsErQ8pVD3bLHbA==
 
 chart.js@^4.5.1:
-  version "4.6.3"
-  resolved "https://registry.yarnpkg.com/chart.js/-/chart.js-4.6.3.tgz#50bcd26b173fc31dda6221ca6629af58c4e29e4a"
-  integrity sha512-KbF9XJ3USE/eqhh5yNJh5fNIu/yDtVabYaNk2SueG86wpmN4XPAp+EAiOsTMQWdvnhUEDfvqd3RJuM37cWEKXg==
+  version "4.6.4"
+  resolved "https://registry.yarnpkg.com/chart.js/-/chart.js-4.6.4.tgz#93ff37901c9bb94580dfbbc9d1b029146dd83099"
+  integrity sha512-gY/VvLgTTN1lLn3CPDjkaNp3SGj8rYbE0mQy3DAGJO4Gi8wyRz3045j8srUntjZpJCwErHBJ/bww1X9OGnZdAQ==
   dependencies:
     "@kurkle/color" "^0.6.6"
 
@@ -1234,9 +1234,9 @@ next@^15.5.24:
     sharp "^0.34.3 || ^0.35.5"
 
 node-releases@^2.0.70:
-  version "2.0.70"
-  resolved "https://registry.yarnpkg.com/node-releases/-/node-releases-2.0.70.tgz#d892183cbd118108b63c1abf2e7f285dedade473"
-  integrity sha512-y/7KPRPlbPTIQqq+nXYiP3FPcnKP/9jGrMDENgjy72T2S6XhtnSjry0wbQhi7h/CR5BuR5Q4gN7zURnq9BEWIA==
+  version "2.0.71"
+  resolved "https://registry.yarnpkg.com/node-releases/-/node-releases-2.0.71.tgz#d469bb3dff8318bf94a620c571edc5535b6db135"
+  integrity sha512-cStaBkGexA4a3nKGgUOEwSMTmRkRtj6KQGFAPpa/erYWTA72Hkc63mAP1pAC+TA96cdXdGbX5mKDojzdqRR1Kg==
 
 normalize-path@^3.0.0, normalize-path@~3.0.0:
   version "3.0.0"
@@ -1653,9 +1653,9 @@ undici-types@~6.21.0:
   integrity sha512-iwDZqg0QAGrg9Rav5H4n0M64c3mkR59cJ6wQp+7C4nI0gsmExaedaYLNO44eT4AtBBwjbTiGPMlt2Md0T9H9JQ==
 
 update-browserslist-db@^1.4.0:
-  version "1.4.0"
-  resolved "https://registry.yarnpkg.com/update-browserslist-db/-/update-browserslist-db-1.4.0.tgz#2b03b1089585b595fd2c38a9c021c0e40a441633"
-  integrity sha512-WPJuOnjI9FWDct4fB+ej4Mz8opLaw5CDcZ2t44tFZ0vIQVYWzBhWR3mkixuUj/A7+vY4V9+ApOZ2YYLwdgq46w==
+  version "1.4.1"
+  resolved "https://registry.yarnpkg.com/update-browserslist-db/-/update-browserslist-db-1.4.1.tgz#fb0e77f353490b26c1b7ed7166bf3a8caffc27eb"
+  integrity sha512-6wmRjs6dnDMdO/Lez70VsBVHFnnKnhH2klppmVds65i3Pf4U93jaxLp789FgG0lJcAdED7bvxPSK5HFDvbMlzQ==
   dependencies:
     escalade "^3.2.0"
     picocolors "^1.1.1"
